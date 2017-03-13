@@ -1,3 +1,6 @@
+ 
+## User stories checklist   
+
    - [X] As an author I want to make posts.
    - [ ] As an author, posts I create can link to images.
    - [ ] As a server admin, images can be hosted on my server.
