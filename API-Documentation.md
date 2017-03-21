@@ -55,7 +55,7 @@ The [Profile API](https://github.com/Web-Applications-and-Architect-Group/cmput4
 - Authentication Required: No
 
 ---------
-# [Friend]（）
+# [Friend]()
 The [Friend API]() will handle the friend inquiry from other servers and all the friend requests.
 
 ## Retrieve all friends of a specific author that's in the provided author list
