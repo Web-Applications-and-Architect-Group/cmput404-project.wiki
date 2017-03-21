@@ -28,7 +28,6 @@ GET /service/author/{author_id}
     }
   ],
 
-  # Optional attributes
   "github": "http://github.com/lara",
   "firstName": "Lara",
   "lastName": "Smith",
