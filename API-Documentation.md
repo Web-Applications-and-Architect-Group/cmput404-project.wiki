@@ -46,7 +46,7 @@ The [Comments API](https://github.com/Web-Applications-and-Architect-Group/cmput
 
 -------------------------
 # Profile
-The [Profile API](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Comments-API) is used to retrieve an user's profile.
+The [Profile API](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Profile-API) is used to retrieve an user's profile.
 
 ## [Retrieve an user's profile]()
 
