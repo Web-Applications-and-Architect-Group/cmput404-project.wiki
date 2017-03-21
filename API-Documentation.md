@@ -3,7 +3,7 @@ This article described all the current exist API on our project.
 -----------
 # Post APIs
 
-## [Getting all public posts](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Post-API#Getting-all-public-posts)
+## [Getting all public posts](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Post-API#getting-all-public-posts)
 
 - Method: GET
 - URL: /service/posts
