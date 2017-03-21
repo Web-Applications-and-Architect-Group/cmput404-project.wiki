@@ -1,6 +1,6 @@
 # Documentation
 
-- [Get Start](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/blob/master/README.md)
-- [API documentation](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/API-Documentation)  
-- [User Stories](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/User-Stories)   
-- [References]()
+## 1) [Geting Start](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/blob/master/README.md)
+## 2) [API documentation](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/API-Documentation)  
+## 3) [User Stories](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/User-Stories)   
+## 4) [References]()
