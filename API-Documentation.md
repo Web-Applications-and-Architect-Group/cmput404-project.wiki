@@ -1,17 +1,76 @@
 This article described all the current exist API on our project.
 
-## Getting all public posts from our server
+-----------
+# Post APIs
 
-- Request: GET
-- url: /view_all_posts
+## [Getting all public posts]()
 
-## Retrive a user's profile
+- Method: GET
+- URL: /service/posts
+- Authentication Required: No
 
-- Request: GET
-- url: /view_profile/{username}
+## [Retrive a post]()
 
-## Retrive a post
+- Method: GET
+- URL: /service/posts/{post_id}
+- Authentication Required: Yes
 
-- Request: GET
-- url: post/{post_id}
+## [Retrieve posts made by a specific author that visible to the currently authenticated user]()
 
+- Method: GET
+- URL: /service/author/{author_id}/posts
+- Authentication Required: Yes
+
+## [Retrieve all posts that visible to the currently authenticated user]()
+
+- Method: GET
+- URL: /service/author/posts
+- Authentication Required: Yes
+
+------------------
+# Comment APIs
+
+## [Retrieve comments in a post]()
+
+- Method: GET
+- URL: /service/posts/{post_id}/comments
+- Authentication Required: No
+
+## [Adding comments to a post]()
+
+- Method: POST
+- URL: /service/posts/{post_id}/comments
+- Authentication Required: Yes
+
+-------------------------
+# Friend and Profile APIs
+
+## [Retrieve an user's profile]()
+
+- Method: GET
+- URL: /service/author/{author_id}
+- Authentication Required: No
+
+## [Retrieve all friends of a specific author that's in the provided author list]()
+
+- Method: POST
+- URL: /service/author/{author_id}/friends/ 
+- Authentication Required: No
+
+## [Retrieve all following authors of a specific author]()
+
+- Method: GET
+- URL: /service/author/{author_id}/friends/ 
+- Authentication Required: No
+
+## [Inquiry whether two authors are friend]() #TODO
+
+- Method: GET
+- URL: /service/author/{author_id1}/friends/{service2}/author/{author_id2}
+- Authentication Required: No
+
+## [Make a friend request]()
+
+- Method: POST
+- URL: /service/friendrequest
+- Authentication Required: Yes
