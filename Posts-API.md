@@ -1,6 +1,6 @@
 # Posts
 
-This API is a read-only interface to retrieve posts hosted on our server. It supports [pagination]() and [size]() option. The Posts power the various posts on the site. 
+This API is a read-only interface to retrieve posts hosted on our server. It supports [pagination]() and [size]() option. 
 
 - [Getting all public posts](#getting-all-public-posts)
 - [Retrive a post](#retrive-a-post)
