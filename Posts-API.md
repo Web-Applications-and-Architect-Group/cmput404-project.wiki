@@ -1,8 +1,8 @@
-# Post APIs
+# Posts
 
-This is a read-only API to the posts on our server. It supports pagination and size option. 
+This API is a read-only interface to all the posts that host on our server. It supports pagination and size option. All Posts APIs have the same response format. 
 
-All Post APIs have the same response format:
+An example response of ```GET /service/posts?page=2&size=2``` is shown below:
 ```c
 { 
    "example": "needs to add an example here"
