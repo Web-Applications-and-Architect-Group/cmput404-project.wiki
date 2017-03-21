@@ -16,6 +16,8 @@ An example response of ```GET /service/posts?page=2&size=2``` is shown below:
 }
 ```
 
+---------------------------
+
 ## Getting all public posts
 
 - Method: GET
