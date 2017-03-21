@@ -16,11 +16,15 @@ The [Posts API](https://github.com/Web-Applications-and-Architect-Group/cmput404
 - URL: /service/posts
 - Authentication Required: No
 
+  [view details](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Posts-API#getting-all-public-posts)
+
 ## Retrive a post
 
 - Method: GET
 - URL: /service/posts/{post_id}
 - Authentication Required: Yes
+
+  [view details](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Posts-API#retrive-a-post)
 
 ## Retrieve posts made by a specific author that visible to the currently authenticated user
 
@@ -28,11 +32,15 @@ The [Posts API](https://github.com/Web-Applications-and-Architect-Group/cmput404
 - URL: /service/author/{author_id}/posts
 - Authentication Required: Yes
 
+  [view details](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Posts-API#retrieve-posts-made-by-a-specific-author-that-visible-to-the-currently-authenticated-user)
+
 ## Retrieve all posts that visible to the currently authenticated user
 
 - Method: GET
 - URL: /service/author/posts
 - Authentication Required: Yes
+
+  [view details](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Posts-API#retrieve-all-posts-that-visible-to-the-currently-authenticated-user)
 
 ------------------
 # [Comments](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Comments-API)
@@ -44,11 +52,15 @@ The [Comments API](https://github.com/Web-Applications-and-Architect-Group/cmput
 - URL: /service/posts/{post_id}/comments
 - Authentication Required: No
 
+  [view details](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Comments-API#retrieve-comments-in-a-post)
+
 ## Adding comments to a post
 
 - Method: POST
 - URL: /service/posts/{post_id}/comments
 - Authentication Required: Yes
+
+  [view details](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Comments-API#adding-comments-to-a-post)
 
 -------------------------
 # [Profile](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Profile-API)
@@ -60,9 +72,11 @@ The [Profile API](https://github.com/Web-Applications-and-Architect-Group/cmput4
 - URL: /service/author/{author_id}
 - Authentication Required: No
 
+  [view details](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Profile-API#retrieve-an-users-profile)
+
 ---------
-# [Friend](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Friend-API#inquiry-whether-two-authors-are-friend)
-The [Friend API](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Friend-API#inquiry-whether-two-authors-are-friend) will handle the friend inquiry requests from other servers and all the friend requests.
+# [Friend](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Friend-API)
+The [Friend API](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Friend-API) will handle the friend inquiry requests from other servers and all the friend requests.
 
 ## Retrieve all friends of a specific author that's in the provided author list
 
@@ -70,11 +84,15 @@ The [Friend API](https://github.com/Web-Applications-and-Architect-Group/cmput40
 - URL: /service/author/{author_id}/friends/ 
 - Authentication Required: No
 
+  [view details](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Friend-API#retrieve-all-friends-of-a-specific-author-thats-in-the-provided-author-list)
+
 ## Retrieve all following authors of a specific author
 
 - Method: GET
 - URL: /service/author/{author_id}/friends/ 
 - Authentication Required: No
+
+  [view details](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Friend-API#retrieve-all-following-authors-of-a-specific-author)
 
 ## Inquiry whether two authors are friend [#TODO]()
 
@@ -82,8 +100,12 @@ The [Friend API](https://github.com/Web-Applications-and-Architect-Group/cmput40
 - URL: /service/author/{author_id1}/friends/{service2}/author/{author_id2}
 - Authentication Required: No
 
+  [view details](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Friend-API#inquiry-whether-two-authors-are-friend)
+
 ## Make a friend request
 
 - Method: POST
 - URL: /service/friendrequest
 - Authentication Required: Yes
+
+  [view details](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Friend-API#make-a-friend-request)
