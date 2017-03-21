@@ -1,9 +1,9 @@
 # Comments
 
-List of comments in a post or add comments to a post. This API supports [pagination]() and [size]() option.
+This API is used to pull comments from a post or add comments to a post. This API supports [pagination]() and [size]() option.
 
-- [Getting all public posts](#getting-all-public-posts)
-- [Retrive a post](#retrive-a-post)
+- [Retrieve comments in a post](#retrieve-comments-in-a-post)
+- [Adding comments to a post](#adding-comments-to-a-post)
 
 ---------------------------
 
@@ -49,3 +49,44 @@ An example response of ```GET http://service/posts/{post_id}/comments?page=2&siz
 ``` 
 POST /service/posts/{post_id}/comments 
 ```
+**Example request body**:
+```c
+{
+	"query": "addComment",
+	"post":"http://whereitcamefrom.com/posts/zzzzz",
+	"comment":{
+	    "author":{
+	           # ID of the Author
+                   "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+		   "host":"http://127.0.0.1:5454/",
+		   "displayName":"Greg Johnson",
+                   "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+		   "github": "http://github.com/gjohnson"
+	   },
+	   "comment":"Sick Olde English",
+	   "contentType":"text/markdown",
+	   "published":"2015-03-09T13:07:04+00:00",
+	   "id":"de305d54-75b4-431b-adb2-eb6b9e546013"
+	}
+}
+```
+
+**Successful response body**:
+```c
+{
+	"query": "addComment",
+        "success":true,
+        "message":"Comment Added"
+}
+```
+status code: 200 OK
+
+**Fail response body** (usually happens when trying to add comments in a non-visible post):
+```c
+{
+	"query": "addComment",
+        "success":false,
+        "message":"Comment not allowed"
+}
+```
+status code: 403 Forbidden
