@@ -29,7 +29,8 @@ The [Posts API](https://github.com/Web-Applications-and-Architect-Group/cmput404
 - Authentication Required: Yes
 
 ------------------
-# Comment APIs
+# Comments
+The [Comments API](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Comments-API) is used to retrieve comments or add new comments in a post.
 
 ## [Retrieve comments in a post]()
 
