@@ -9,19 +9,19 @@ This article described all the current exist API on our project.
 - URL: /service/posts
 - Authentication Required: No
 
-## [Retrive a post]()
+## [Retrive a post](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Post-API#)
 
 - Method: GET
 - URL: /service/posts/{post_id}
 - Authentication Required: Yes
 
-## [Retrieve posts made by a specific author that visible to the currently authenticated user]()
+## [Retrieve posts made by a specific author that visible to the currently authenticated user](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Post-API#)
 
 - Method: GET
 - URL: /service/author/{author_id}/posts
 - Authentication Required: Yes
 
-## [Retrieve all posts that visible to the currently authenticated user]()
+## [Retrieve all posts that visible to the currently authenticated user](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Post-API#)
 
 - Method: GET
 - URL: /service/author/posts
