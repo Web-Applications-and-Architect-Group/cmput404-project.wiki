@@ -45,13 +45,18 @@ The [Comments API](https://github.com/Web-Applications-and-Architect-Group/cmput
 - Authentication Required: Yes
 
 -------------------------
-# Friend and Profile APIs
+# Profile
+The [Profile API](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Comments-API) is used to retrieve an user's profile.
 
 ## [Retrieve an user's profile]()
 
 - Method: GET
 - URL: /service/author/{author_id}
 - Authentication Required: No
+
+---------
+# Friend
+The [Friend API]() will handle the friend inquiry from other servers and all the friend requests.
 
 ## [Retrieve all friends of a specific author that's in the provided author list]()
 
