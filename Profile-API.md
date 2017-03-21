@@ -1,7 +1,7 @@
 # Profile
 The [Profile API](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Comments-API) is used to retrieve an user's profile.
 
-## [Retrieve an user's profile]()
+## Retrieve an user's profile
 
 - Method: GET
 - URL: /service/author/{author_id}
