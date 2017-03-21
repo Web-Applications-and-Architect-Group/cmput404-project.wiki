@@ -1,27 +1,28 @@
 This article described all the current exist API on our project.
 
 -----------
-# Post APIs
+# Posts
+The [Posts API](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Posts-API) is a read-only interface to posts hosted on our server.
 
-## [Getting all public posts](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Post-APIs#getting-all-public-posts)
+## [Getting all public posts](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Posts-API#getting-all-public-posts)
 
 - Method: GET
 - URL: /service/posts
 - Authentication Required: No
 
-## [Retrive a post](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Post-APIs#)
+## [Retrive a post](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Posts-API#)
 
 - Method: GET
 - URL: /service/posts/{post_id}
 - Authentication Required: Yes
 
-## [Retrieve posts made by a specific author that visible to the currently authenticated user](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Post-APIs#)
+## [Retrieve posts made by a specific author that visible to the currently authenticated user](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Posts-API#)
 
 - Method: GET
 - URL: /service/author/{author_id}/posts
 - Authentication Required: Yes
 
-## [Retrieve all posts that visible to the currently authenticated user](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Post-APIs#)
+## [Retrieve all posts that visible to the currently authenticated user](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Posts-API#)
 
 - Method: GET
 - URL: /service/author/posts
