@@ -5,15 +5,6 @@ List of comments in a post or add comments to a post. This API supports [paginat
 - [Getting all public posts](#getting-all-public-posts)
 - [Retrive a post](#retrive-a-post)
 
-All Posts APIs have the same response format. 
-
-An example response of ```GET /service/posts?page=2&size=2``` is shown below:
-```c
-{ 
-   "example": "needs to add an example here"
-}
-```
-
 ---------------------------
 
 ## Retrieve comments in a post
@@ -25,6 +16,27 @@ An example response of ```GET /service/posts?page=2&size=2``` is shown below:
 **Usage**: 
 ``` 
 GET /service/posts/{post_id}/comments
+```
+
+An example response of ```GET http://service/posts/{post_id}/comments?page=2&size=2``` is shown below:
+```c
+{
+	"query": "comments",
+    	"count": 1023,
+    	"size": 50,
+        "next": "http://service/posts/{post_id}/comments?page=5",
+    	"previous": "http://service/posts/{post_id}/comments?page=3",
+        "comments":[{
+        	"author":{
+                	"id":"http://127.0.0.1:5454/8d919f29c12e8f97bcbbd34cc908f19ab9496989",
+                	"host":"http://127.0.0.1:5454/",
+                	"displayName":"Greg"
+        	},
+        	"comment":"Sick Olde English"
+       		"published":"2015-03-09T13:07:04+00:00",
+                "id":"5471fe89-7697-4625-a06e-b3ad18577b72"
+        }]
+}
 ```
 
 ## Adding comments to a post
