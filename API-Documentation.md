@@ -94,7 +94,7 @@ The [Friend API](https://github.com/Web-Applications-and-Architect-Group/cmput40
 
   [view details](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Friend-API#retrieve-all-following-authors-of-a-specific-author)
 
-## Inquiry whether two authors are friend [#TODO]()
+## Inquiry whether two authors are friend 
 
 - Method: GET
 - URL: /service/author/{author_id1}/friends/{service2}/author/{author_id2}
