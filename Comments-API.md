@@ -7,6 +7,20 @@ This API is used to pull comments from a post or add comments to a post. This AP
 
 ---------------------------
 
+In each comments, we have:
+* "author"
+* "post"
+* "size"
+* "post_id"
+*
+
+In each author, we have:
+* "display name"
+* "id"
+* "github"
+* "url"
+* "host"
+
 ## Retrieve comments in a post
 
 - Method: GET
@@ -20,9 +34,13 @@ GET /service/posts/{post_id}/comments
 
 An example response of ```GET http://service/posts/{post_id}/comments?page=2&size=2``` is shown below:
 ```c
+HTTP 200 OK
+Allow: GET, POST
+Content-Type: application/json
+
 {
 	"query": "comments",
-    	"count": 1023,
+    	"count": 1,
     	"size": 50,
         "next": "http://service/posts/{post_id}/comments?page=5",
     	"previous": "http://service/posts/{post_id}/comments?page=3",
@@ -30,7 +48,7 @@ An example response of ```GET http://service/posts/{post_id}/comments?page=2&siz
         	"author":{
                 	"id":"http://127.0.0.1:5454/8d919f29c12e8f97bcbbd34cc908f19ab9496989",
                 	"host":"http://127.0.0.1:5454/",
-                	"displayName":"Greg"
+                	"displayName":"Admin2"
         	},
         	"comment":"Sick Olde English"
        		"published":"2015-03-09T13:07:04+00:00",
