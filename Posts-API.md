@@ -6,7 +6,6 @@ This API is a read-only interface to retrieve posts hosted on our server. It sup
 - [Retrive a post](#retrive-a-post)
 - [Retrieve posts made by a specific author that visible to the currently authenticated user](#retrieve-posts-made-by-a-specific-author-that-visible-to-the-currently-authenticated-user)
 - [Retrieve all posts that visible to the currently authenticated user](#retrieve-all-posts-that-visible-to-the-currently-authenticated-user)
-- [Notation in Post](#Notation)
 
 In each posts, we have:
 
@@ -39,7 +38,6 @@ Content-Type: application/json
 ```
 
 ---------------------------
-## Notation
 
 ## Getting all public posts
 
