@@ -49,7 +49,8 @@ Content-Type: application/json
 ``` 
 GET /service/posts 
 ```
-```
+**Example**:
+```c
 Test
 ```
 
