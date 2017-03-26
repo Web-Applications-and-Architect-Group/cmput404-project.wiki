@@ -240,6 +240,66 @@ GET /service/posts
 ``` 
 GET /service/posts/{post_id} 
 ```
+**Example**:
+```c
+HTTP 200 OK
+Allow: GET, POST, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "query": "posts",
+    "count": 1,
+    "size": 50,
+    "posts": [
+        {
+            "title": "A",
+            "source": "http://127.0.0.1:8000/service/posts/c3fececb-ac39-48ef-a882-20879ebda8de",
+            "origin": "http://127.0.0.1:8000/service/posts/c3fececb-ac39-48ef-a882-20879ebda8de",
+            "description": "A",
+            "contentType": "image/png;base64",
+            "content": "A",
+            "author": {
+                "id": "46cf87c8-58be-4b46-a957-16cab5e039ca",
+                "host": "http://127.0.0.1:8000",
+                "displayName": "admin",
+                "url": "http://127.0.0.1:8000/service/author/46cf87c8-58be-4b46-a957-16cab5e039ca",
+                "github": "",
+                "bio": "I love"
+            },
+            "categories": [
+                "QWER"
+            ],
+            "count": 1,
+            "size": 50,
+            "next": "http://127.0.0.1:8000/service/posts/c3fececb-ac39-48ef-a882-20879ebda8de/comments",
+            "comments": [
+                {
+                    "author": {
+                        "id": "46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "host": "http://127.0.0.1:8000",
+                        "displayName": "admin",
+                        "url": "http://127.0.0.1:8000/service/author/46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "github": "",
+                        "bio": "I love"
+                    },
+                    "comment": "A",
+                    "contentType": "text/plain",
+                    "published": "2017-03-26T21:17:17.187214Z",
+                    "id": "aecf2611-571d-43bd-922d-301406d423b1"
+                }
+            ],
+            "published": "2017-03-26T21:17:02.394763Z",
+            "id": "c3fececb-ac39-48ef-a882-20879ebda8de",
+            "visibility": "PUBLIC",
+            "visibleTo": [
+                5
+            ],
+            "unlisted": false
+        }
+    ]
+}
+```
 
 ## Retrieve posts made by a specific author that visible to the currently authenticated user
 
