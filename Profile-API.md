@@ -36,7 +36,6 @@ GET /service/author/{author_id}
 }
 ```
 **Example**:
-**Usage**:
 ```
 GET /service/author/e65030b3-81cc-4efb-9d93-79f269e3042c
 ```
