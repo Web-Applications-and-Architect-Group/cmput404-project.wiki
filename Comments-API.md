@@ -12,7 +12,6 @@ In each comments, we have:
 * "post"   : Which post is this comment belongs to.
 * "size"   : The size of the comment.
 * "post_id": The uuid of this post.
-*
 
 In each author, we have:
 * "display name" : Very much like username, It's just a shown name.
