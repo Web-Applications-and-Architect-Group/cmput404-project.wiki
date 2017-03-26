@@ -49,6 +49,9 @@ Content-Type: application/json
 ``` 
 GET /service/posts 
 ```
+```
+Test
+```
 
 ## Retrive a post
 
