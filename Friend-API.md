@@ -140,14 +140,14 @@ POST /service/friendrequest
 	"author": {
 		"id":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
 		"host":"http://127.0.0.1:5454/",
-		"displayName":"Greg Johnson"
-                "url":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+		"displayName":"Greg Johnson",
+                "url":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013"
 	},
 	"friend": {
-		"id":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e637281",
-		"host":"http://127.0.0.1:5454/",
-		"displayName":"Lara Croft",
-                "url":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+		"id":"e65030b3-81cc-4efb-9d93-79f269e3042c",
+		"host":"http://127.0.0.1:8000/",
+		"displayName":"shenqidediqiu",
+                "url":"http://127.0.0.1:8000/service/author/e65030b3-81cc-4efb-9d93-79f269e3042c"
 
 	}
 }
@@ -155,10 +155,15 @@ POST /service/friendrequest
 
 **Successful response body**:
 ```c
+HTTP 200 OK
+Allow: POST, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
 {
-	"query": "friendrequest",
-        "success":true,
-        "message":"Friend request sent"
+    "query": "friendrequest",
+    "success": true,
+    "message": "Friend request sent"
 }
 ```
 status code: 200 OK
