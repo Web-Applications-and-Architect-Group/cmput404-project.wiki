@@ -2,6 +2,26 @@
 
 This API is a read-only interface to retrieve posts hosted on our server. It supports [pagination]() and [size]() option. 
 
+In each post, we have:
+* "author" : The author that made this post.
+* "title"   : The title of this post.
+* "source"   : where did you get this post from.
+* "origin": where is it actually from
+* "Content-Type" : The content type of this post.
+* "description"    : The short description of this post.
+* "published"    : The publish date of this post.
+* "categories"    : The categories of this post.
+* "visibility"    : The visibility of this post, this post is visible to which group of people.
+* "visibleTo"    : This post is visible to some specific author.
+* "unlisted"    : True if this post is unlisted, it is shareable by url only.
+
+In each author, we have:
+* "display name" : Very much like username, It's just a shown name.
+* "id"           : The uuid of the author.
+* "github"       : The github link of the author.
+* "url"          : The url of this author.
+* "host"         : The host of this author.
+
 - [Getting all public posts](#getting-all-public-posts)
 - [Retrive a post](#retrive-a-post)
 - [Retrieve posts made by a specific author that visible to the currently authenticated user](#retrieve-posts-made-by-a-specific-author-that-visible-to-the-currently-authenticated-user)
