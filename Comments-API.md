@@ -31,7 +31,66 @@ In each author, we have:
 ``` 
 GET /service/posts/{post_id}/comments
 ```
+**Example**:
+```
+GET /service/posts/99ed7a08-067c-4ab8-8284-e94d914381f4/comments
+```
+```c
+HTTP 200 OK
+Allow: GET, POST, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
 
+{
+    "query": "comments",
+    "count": 3,
+    "size": 5,
+    "comments": [
+        {
+            "author": {
+                "id": "983dfeca-4b2c-42e0-bbc0-f32d1abc81f3",
+                "host": "http://127.0.0.1:8000",
+                "displayName": "admin",
+                "url": "http://127.0.0.1:8000/service/author/983dfeca-4b2c-42e0-bbc0-f32d1abc81f3",
+                "github": "",
+                "bio": ""
+            },
+            "comment": "A",
+            "contentType": "text/plain",
+            "published": "2017-03-26T23:09:52.059167Z",
+            "id": "838f103b-7f36-421e-bef4-43e48a681773"
+        },
+        {
+            "author": {
+                "id": "983dfeca-4b2c-42e0-bbc0-f32d1abc81f3",
+                "host": "http://127.0.0.1:8000",
+                "displayName": "admin",
+                "url": "http://127.0.0.1:8000/service/author/983dfeca-4b2c-42e0-bbc0-f32d1abc81f3",
+                "github": "",
+                "bio": ""
+            },
+            "comment": "B",
+            "contentType": "text/plain",
+            "published": "2017-03-26T23:09:54.806971Z",
+            "id": "52fc2313-cd5e-4797-a55e-3d4c12ea1870"
+        },
+        {
+            "author": {
+                "id": "983dfeca-4b2c-42e0-bbc0-f32d1abc81f3",
+                "host": "http://127.0.0.1:8000",
+                "displayName": "admin",
+                "url": "http://127.0.0.1:8000/service/author/983dfeca-4b2c-42e0-bbc0-f32d1abc81f3",
+                "github": "",
+                "bio": ""
+            },
+            "comment": "AAAAAAAA",
+            "contentType": "text/plain",
+            "published": "2017-03-26T23:09:58.588914Z",
+            "id": "2d0ef6de-a1f8-4bf3-9721-d74daae693f6"
+        }
+    ]
+}
+```
 An example response of ```GET http://service/posts/{post_id}/comments?page=2&size=2``` is shown below:
 ```c
 HTTP 200 OK
