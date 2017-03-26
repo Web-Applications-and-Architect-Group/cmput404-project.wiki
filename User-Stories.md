@@ -5,7 +5,7 @@
    - [X] As an author, posts I create can link to images.
    - [X] As a server admin, images can be hosted on my server.
    - [X] As an author, posts I create be private to me
-   - [ ]As an author, posts I create be private to another author
+   - [ ] As an author, posts I create be private to another author
    - [X] As an author, posts I create be private to my friends
    - [ ] As an author, posts I create be private to friends of friends
    - [X] As an author, posts I create be private to only friends on my host
