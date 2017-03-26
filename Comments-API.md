@@ -128,23 +128,31 @@ POST /service/posts/{post_id}/comments
 ```
 **Example request body**:
 ```c
+HTTP 200 OK
+Allow: GET, POST, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
 {
-	"query": "addComment",
-	"post":"http://whereitcamefrom.com/posts/zzzzz",
-	"comment":{
-	    "author":{
-	           # ID of the Author
-                   "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
-		   "host":"http://127.0.0.1:5454/",
-		   "displayName":"Greg Johnson",
-                   "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
-		   "github": "http://github.com/gjohnson"
-	   },
-	   "comment":"Sick Olde English",
-	   "contentType":"text/markdown",
-	   "published":"2015-03-09T13:07:04+00:00",
-	   "id":"de305d54-75b4-431b-adb2-eb6b9e546013"
-	}
+    "query": "comments",
+    "count": 1,
+    "size": 5,
+    "comments": [
+        {
+            "author": {
+                "id": "http://127.0.0.1:8000/service/posts/679ee868-74d9-49d0-822a-985d9f08a861",
+                "host": "http://127.0.0.1:5454/",
+                "displayName": "Greg Johnson",
+                "url": "http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+                "github": "http://github.com/gjohnson",
+                "bio": ""
+            },
+            "comment": "Sick Olde English",
+            "contentType": "text/plain",
+            "published": "2017-03-26T23:16:15.353430Z",
+            "id": "de305d54-75b4-431b-adb2-eb6b9e546013"
+        }
+    ]
 }
 ```
 
