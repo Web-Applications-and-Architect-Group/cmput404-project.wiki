@@ -51,7 +51,183 @@ GET /service/posts
 ```
 **Example**:
 ```c
-Test
+{
+    "query": "posts",
+    "count": 2,
+    "size": 50,
+    "posts": [
+        {
+            "title": "A",
+            "source": "http://127.0.0.1:8000/service/posts/73a61953-e788-4633-ada6-f94cc77901b0",
+            "origin": "http://127.0.0.1:8000/service/posts/73a61953-e788-4633-ada6-f94cc77901b0",
+            "description": "fds",
+            "contentType": "text/plain",
+            "content": "fds",
+            "author": {
+                "id": "46cf87c8-58be-4b46-a957-16cab5e039ca",
+                "host": "http://127.0.0.1:8000",
+                "displayName": "admin",
+                "url": "http://127.0.0.1:8000/service/author/46cf87c8-58be-4b46-a957-16cab5e039ca",
+                "github": "",
+                "bio": "I love"
+            },
+            "categories": [],
+            "count": 5,
+            "size": 50,
+            "next": "http://127.0.0.1:8000/service/posts/73a61953-e788-4633-ada6-f94cc77901b0/comments",
+            "comments": [
+                {
+                    "author": {
+                        "id": "46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "host": "http://127.0.0.1:8000",
+                        "displayName": "admin",
+                        "url": "http://127.0.0.1:8000/service/author/46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "github": "",
+                        "bio": "I love"
+                    },
+                    "comment": "a",
+                    "contentType": "text/plain",
+                    "published": "2017-03-26T20:58:51.930942Z",
+                    "id": "1326c10e-7009-42c4-b238-95852540b90d"
+                },
+                {
+                    "author": {
+                        "id": "46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "host": "http://127.0.0.1:8000",
+                        "displayName": "admin",
+                        "url": "http://127.0.0.1:8000/service/author/46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "github": "",
+                        "bio": "I love"
+                    },
+                    "comment": "AA",
+                    "contentType": "text/plain",
+                    "published": "2017-03-26T20:59:00.850183Z",
+                    "id": "afa4dfe2-3246-4963-88f3-3aae0a125c5d"
+                },
+                {
+                    "author": {
+                        "id": "46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "host": "http://127.0.0.1:8000",
+                        "displayName": "admin",
+                        "url": "http://127.0.0.1:8000/service/author/46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "github": "",
+                        "bio": "I love"
+                    },
+                    "comment": "AA",
+                    "contentType": "text/plain",
+                    "published": "2017-03-26T20:59:04.654843Z",
+                    "id": "b4e4e3ca-23dc-4951-bc13-70a2cbe16def"
+                },
+                {
+                    "author": {
+                        "id": "46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "host": "http://127.0.0.1:8000",
+                        "displayName": "admin",
+                        "url": "http://127.0.0.1:8000/service/author/46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "github": "",
+                        "bio": "I love"
+                    },
+                    "comment": "A",
+                    "contentType": "text/plain",
+                    "published": "2017-03-26T21:07:24.170538Z",
+                    "id": "8430becd-6f01-4a97-b27c-fbd74477ef91"
+                },
+                {
+                    "author": {
+                        "id": "46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "host": "http://127.0.0.1:8000",
+                        "displayName": "admin",
+                        "url": "http://127.0.0.1:8000/service/author/46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "github": "",
+                        "bio": "I love"
+                    },
+                    "comment": "A",
+                    "contentType": "text/plain",
+                    "published": "2017-03-26T21:07:27.939553Z",
+                    "id": "9e01e391-149c-494e-b08f-c13501d3ed0c"
+                },
+                {
+                    "author": {
+                        "id": "46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "host": "http://127.0.0.1:8000",
+                        "displayName": "admin",
+                        "url": "http://127.0.0.1:8000/service/author/46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "github": "",
+                        "bio": "I love"
+                    },
+                    "comment": "A",
+                    "contentType": "text/plain",
+                    "published": "2017-03-26T21:07:33.379709Z",
+                    "id": "82599649-253a-40bb-a142-5afd8e2f0f77"
+                },
+                {
+                    "author": {
+                        "id": "46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "host": "http://127.0.0.1:8000",
+                        "displayName": "admin",
+                        "url": "http://127.0.0.1:8000/service/author/46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "github": "",
+                        "bio": "I love"
+                    },
+                    "comment": "A",
+                    "contentType": "text/plain",
+                    "published": "2017-03-26T21:07:37.557195Z",
+                    "id": "79c96fc7-d304-4d48-8171-aeb658cdea50"
+                }
+            ],
+            "published": "2017-03-26T21:16:36.316433Z",
+            "id": "73a61953-e788-4633-ada6-f94cc77901b0",
+            "visibility": "PUBLIC",
+            "visibleTo": [],
+            "unlisted": false
+        },
+        {
+            "title": "A",
+            "source": "http://127.0.0.1:8000/service/posts/c3fececb-ac39-48ef-a882-20879ebda8de",
+            "origin": "http://127.0.0.1:8000/service/posts/c3fececb-ac39-48ef-a882-20879ebda8de",
+            "description": "A",
+            "contentType": "image/png;base64",
+            "content": "A",
+            "author": {
+                "id": "46cf87c8-58be-4b46-a957-16cab5e039ca",
+                "host": "http://127.0.0.1:8000",
+                "displayName": "admin",
+                "url": "http://127.0.0.1:8000/service/author/46cf87c8-58be-4b46-a957-16cab5e039ca",
+                "github": "",
+                "bio": "I love"
+            },
+            "categories": [
+                "QWER"
+            ],
+            "count": 1,
+            "size": 50,
+            "next": "http://127.0.0.1:8000/service/posts/c3fececb-ac39-48ef-a882-20879ebda8de/comments",
+            "comments": [
+                {
+                    "author": {
+                        "id": "46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "host": "http://127.0.0.1:8000",
+                        "displayName": "admin",
+                        "url": "http://127.0.0.1:8000/service/author/46cf87c8-58be-4b46-a957-16cab5e039ca",
+                        "github": "",
+                        "bio": "I love"
+                    },
+                    "comment": "A",
+                    "contentType": "text/plain",
+                    "published": "2017-03-26T21:17:17.187214Z",
+                    "id": "aecf2611-571d-43bd-922d-301406d423b1"
+                }
+            ],
+            "published": "2017-03-26T21:17:02.394763Z",
+            "id": "c3fececb-ac39-48ef-a882-20879ebda8de",
+            "visibility": "PUBLIC",
+            "visibleTo": [
+                5
+            ],
+            "unlisted": false
+        }
+    ]
+}
 ```
 
 ## Retrive a post
