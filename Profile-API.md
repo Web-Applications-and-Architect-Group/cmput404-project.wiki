@@ -35,3 +35,23 @@ GET /service/author/{author_id}
   "bio": "Hi, I'm Lara"
 }
 ```
+**Example**:
+**Usage**:
+```
+GET /service/author/e65030b3-81cc-4efb-9d93-79f269e3042c
+```
+```c
+HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "id": "e65030b3-81cc-4efb-9d93-79f269e3042c",
+    "host": "http://127.0.0.1:8000",
+    "displayName": "shenqidediqiu",
+    "url": "http://127.0.0.1:8000/service/author/e65030b3-81cc-4efb-9d93-79f269e3042c",
+    "github": "",
+    "bio": ""
+}
+```
