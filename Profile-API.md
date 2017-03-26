@@ -1,6 +1,14 @@
 # Profile
 The [Profile API](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/Comments-API) is used to retrieve an user's profile.
 
+In each profile, we have:
+* "id" : The uuid of the author.
+* "host"   : Which server does this author belongs to.
+* "displayName"   : Just like username, This is the name that will be shown to other authors.
+* "url": The url of this author.
+* "github" : The github of this author.
+* "bio"    : The bio(short description) of this auhtor.
+
 ## Retrieve an user's profile
 
 - Method: GET
