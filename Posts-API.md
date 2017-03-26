@@ -39,7 +39,7 @@ Content-Type: application/json
 ```
 
 ---------------------------
-##Notation
+## Notation
 
 ## Getting all public posts
 
