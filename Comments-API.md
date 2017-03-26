@@ -8,18 +8,18 @@ This API is used to pull comments from a post or add comments to a post. This AP
 ---------------------------
 
 In each comments, we have:
-* "author" : The author that made this comment
-* "post"
-* "size"
-* "post_id"
+* "author" : The author that made this comment.
+* "post"   : Which post is this comment belongs to.
+* "size"   : The size of the comment.
+* "post_id": The uuid of this post.
 *
 
 In each author, we have:
-* "display name"
-* "id"
-* "github"
-* "url"
-* "host"
+* "display name" : Very much like username, It's just a shown name.
+* "id"           : The uuid of the author.
+* "github"       : The github link of the author.
+* "url"          : The url of this author.
+* "host"         : The host of this author.
 
 ## Retrieve comments in a post
 
