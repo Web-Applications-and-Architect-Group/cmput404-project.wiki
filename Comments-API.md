@@ -8,7 +8,7 @@ This API is used to pull comments from a post or add comments to a post. This AP
 ---------------------------
 
 In each comments, we have:
-* "author"
+* "author" : The author that made this comment
 * "post"
 * "size"
 * "post_id"
