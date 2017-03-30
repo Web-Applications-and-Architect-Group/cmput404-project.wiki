@@ -23,6 +23,7 @@ In each post, we have:
 * "visibility"    : The visibility of this post, this post is visible to which group of people.
 * "visibleTo"    : This post is visible to some specific author.
 * "unlisted"    : True if this post is unlisted, it is shareable by url only.
+* "id"           : The uuid of the post.
 
 In each author, we have:
 * "display name" : Very much like username, It's just a shown name.
