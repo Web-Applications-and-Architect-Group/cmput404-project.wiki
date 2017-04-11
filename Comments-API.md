@@ -14,6 +14,7 @@ In each comments, we have:
 * "post_id": The uuid of this post.
 * "Content-Type" : The content type of this comment.
 * "published"    : The publish date of this comment.
+* "id"    : The uuid of the comment.
 
 In each author, we have:
 * "display name" : Very much like username, It's just a shown name.
