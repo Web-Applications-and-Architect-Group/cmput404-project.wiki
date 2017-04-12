@@ -5,8 +5,8 @@
 ## 3) [AJAX Documentation](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/AJAX-Documentation)  
 ## 4) [User Stories](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/wiki/User-Stories)   
 ## 5) [References](https://github.com/Web-Applications-and-Architect-Group/cmput404-project/blob/master/README.md#references)
-
-##Heroku
+  
+# Heroku
 https://safe-lake-64013.herokuapp.com/
-
+   
 [![CMPUT404TEAM4](http://i.imgur.com/sUB4QqD.png)](https://www.youtube.com/watch?v=6HKMhHkkAxc)
